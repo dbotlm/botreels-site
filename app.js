@@ -16,24 +16,27 @@
   let current = null;
   const attach = (box) => {
     const v = $('video', box);
+    if (!v) return null;
     if (!v.getAttribute('src') && v.dataset.src) v.setAttribute('src', v.dataset.src);
     return v;
   };
   const stop = (box) => {
     if (!box) return;
     const v = $('video', box);
+    if (!v) return;
     v.pause();
     box.classList.remove('is-playing');
-    $('.play', box).setAttribute('aria-label', 'Phát mẫu #' + box.dataset.id);
+    $('.play', box)?.setAttribute('aria-label', 'Phát mẫu #' + box.dataset.id);
     if (current === box) current = null;
   };
   const start = (box) => {
-    if (current && current !== box) stop(current);
     const v = attach(box);
+    if (!v) return;
+    if (current && current !== box) stop(current);
     current = box;
     const p = v.play();
     box.classList.add('is-playing');
-    $('.play', box).setAttribute('aria-label', 'Dừng mẫu #' + box.dataset.id);
+    $('.play', box)?.setAttribute('aria-label', 'Dừng mẫu #' + box.dataset.id);
     if (p && p.catch) p.catch(() => stop(box));
   };
   if ('IntersectionObserver' in window) {
@@ -46,6 +49,10 @@
     cards.forEach((c) => io.observe(c));
   }
   for (const box of cards) {
+    if (!$('video', box)) {
+      box.addEventListener('click', () => openSheet(box.dataset.id));
+      continue;
+    }
     if (canHover) {
       box.addEventListener('pointerenter', () => start(box));
       box.addEventListener('pointerleave', () => stop(box));
@@ -91,6 +98,7 @@
   // ---------- hộp chi tiết ----------
   const sheet = $('#sheet');
   const sv = $('#sheet-video');
+  const si = $('#sheet-img');
   function openSheet(id) {
     const d = data[id];
     if (!d || !sheet || typeof sheet.showModal !== 'function') return;
@@ -98,12 +106,20 @@
     $('#sheet-id').textContent = 'Mẫu #' + id;
     $('#sheet-title').textContent = d.name;
     $('#sheet-tags').replaceChildren(...d.tags.map((t) => Object.assign(document.createElement('span'), { textContent: t })));
-    $('#sheet-script').textContent = d.script || '(Chưa có kịch bản)';
+    $('#sheet-script').textContent = d.script || d.blurb || '(Chưa có kịch bản)';
     const v = d.v ? '?v=' + d.v : '';
-    sv.poster = 'media/' + id + '.webp' + v;
-    sv.src = 'media/' + id + '.mp4' + v;
-    sheet.showModal();
-    if (!reduce) sv.play().catch(() => {});
+    if (d.hasVideo) {
+      if (si) si.hidden = true;
+      sv.hidden = false;
+      sv.poster = 'media/' + id + '.webp' + v;
+      sv.src = 'media/' + id + '.mp4' + v;
+      sheet.showModal();
+      if (!reduce) sv.play().catch(() => {});
+    } else {
+      sv.pause(); sv.removeAttribute('src'); sv.hidden = true;
+      if (si) { si.src = 'media/' + id + '.webp' + v; si.alt = d.name; si.hidden = false; }
+      sheet.showModal();
+    }
   }
   const closeSheet = () => { sv.pause(); sv.removeAttribute('src'); sv.load(); };
   $$('.card-more').forEach((b) => b.addEventListener('click', () => openSheet(b.dataset.id)));

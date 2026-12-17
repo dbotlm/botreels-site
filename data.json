@@ -1,6 +1,2633 @@
 {
-  "generatedAt": "2026-12-17T02:32:32.136Z",
-  "count": 0,
-  "featured": null,
-  "items": []
+  "generatedAt": "2026-12-17T02:34:15.385Z",
+  "count": 163,
+  "featured": "017",
+  "items": [
+    {
+      "id": "001",
+      "name": "Hố đen giả định",
+      "blurb": "Shader vũ trụ cho câu hỏi \"nếu như\". Một con số đổi dần trên thẻ đồng hồ.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Shader vũ trụ cho câu hỏi \"nếu như\". Một con số đổi dần trên thẻ đồng hồ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/001.webp?v=tq4lqd"
+    },
+    {
+      "id": "002",
+      "name": "Tia nắng dưới đại dương",
+      "blurb": "Nước xanh ngọc, tia nắng xuyên xuống, sinh vật lớn bơi chậm phát vòng sóng âm mảnh.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Nước xanh ngọc, tia nắng xuyên xuống, sinh vật lớn bơi chậm phát vòng sóng âm mảnh.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/002.webp?v=tq4lqd"
+    },
+    {
+      "id": "003",
+      "name": "Hoạt hình phẳng viền đậm, giờ trôi",
+      "blurb": "Hoạt hình vector viền đậm: một phòng, đồng hồ nhảy giờ, ánh sáng trôi từ đêm sang sáng.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Hoạt hình vector viền đậm: một phòng, đồng hồ nhảy giờ, ánh sáng trôi từ đêm sang sáng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/003.webp?v=tq4lqd"
+    },
+    {
+      "id": "004",
+      "name": "Hồ sơ bí ẩn đêm bão",
+      "blurb": "Đêm bão mưa xiên, vật thể bóng tối giữa sóng, chữ máy gõ, vòng khoanh manh mối, dấu đỏ.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Đêm bão mưa xiên, vật thể bóng tối giữa sóng, chữ máy gõ, vòng khoanh manh mối, dấu đỏ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/004.webp?v=tq4lqd"
+    },
+    {
+      "id": "005",
+      "name": "Zoom thang đo vũ trụ",
+      "blurb": "Camera lùi liên tục, từ ngọn đồi ra tới thiên hà.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Camera lùi liên tục, từ ngọn đồi ra tới thiên hà.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/005.webp?v=tq4lqd"
+    },
+    {
+      "id": "006",
+      "name": "Bản đồ giấy da, chibi đối đầu",
+      "blurb": "Bản đồ cổ giấy da, dấu sáp đỏ đóng xuống, hai nhân vật chibi đồ chơi và đường hành quân.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Bản đồ cổ giấy da, dấu sáp đỏ đóng xuống, hai nhân vật chibi đồ chơi và đường hành quân.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/006.webp?v=tq4lqd"
+    },
+    {
+      "id": "007",
+      "name": "Truyện tin nhắn",
+      "blurb": "Kể chuyện gia đình qua màn hình chat, từng tin hiện ra.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "Kể chuyện gia đình qua màn hình chat, từng tin hiện ra.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/007.webp?v=tq4lqd"
+    },
+    {
+      "id": "008",
+      "name": "Kawaii pastel soi kính lúp",
+      "blurb": "Minh hoạ kawaii pastel viền nâu dày, con vật giữa phòng, kính lúp soi bộ phận bên trong.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Minh hoạ kawaii pastel viền nâu dày, con vật giữa phòng, kính lúp soi bộ phận bên trong.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/008.webp?v=tq4lqd"
+    },
+    {
+      "id": "009",
+      "name": "Bảng terminal xanh lãi kép",
+      "blurb": "Bảng điều khiển nền đen xanh lá: số lớn đếm lên, đường cong tự vẽ, thanh so sánh chốt kết.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "Bảng điều khiển nền đen xanh lá: số lớn đếm lên, đường cong tự vẽ, thanh so sánh chốt kết.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/009.webp?v=tq4lqd"
+    },
+    {
+      "id": "010",
+      "name": "Platformer pixel 8-bit CRT",
+      "blurb": "Cảnh platformer pixel hoàng hôn trong khung CRT, HUD xu điểm, tiêu đề rơi từng chữ.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Cảnh platformer pixel hoàng hôn trong khung CRT, HUD xu điểm, tiêu đề rơi từng chữ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/010.webp?v=tq4lqd"
+    },
+    {
+      "id": "011",
+      "name": "Giấy cắt dán giải thích",
+      "blurb": "Giấy vở, băng keo, nhân vật cắt giấy giảng một ý tâm lý.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Giấy vở, băng keo, nhân vật cắt giấy giảng một ý tâm lý.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/011.webp?v=tq4lqd"
+    },
+    {
+      "id": "012",
+      "name": "Thuỷ mặc trích dẫn",
+      "blurb": "Nét bút lông vẽ núi và lữ khách, minh hoạ một câu nói.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Nét bút lông vẽ núi và lữ khách, minh hoạ một câu nói.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/012.webp?v=tq4lqd"
+    },
+    {
+      "id": "014",
+      "name": "Drone 3D phố đêm low-poly",
+      "blurb": "Camera bay qua thành phố 3D low-poly về đêm, hạ xuống ghim cam, tuyến đường cam tự vẽ.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Camera bay qua thành phố 3D low-poly về đêm, hạ xuống ghim cam, tuyến đường cam tự vẽ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/014.webp?v=tq4lqd"
+    },
+    {
+      "id": "015",
+      "name": "Diorama 3D tua nhanh công trình",
+      "blurb": "Khối đất isometric trên biển mây, cần cẩu dựng nhà theo giai đoạn, trời trôi ngày sang đêm.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Khối đất isometric trên biển mây, cần cẩu dựng nhà theo giai đoạn, trời trôi ngày sang đêm.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/015.webp?v=tq4lqd"
+    },
+    {
+      "id": "016",
+      "name": "Đồ chơi 3D bóng đổi màu",
+      "blurb": "Sản phẩm 3D bóng mềm rơi xuống bục tròn, đổi 3 màu kéo theo nền, giá mới đập xuống.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Sản phẩm 3D bóng mềm rơi xuống bục tròn, đổi 3 màu kéo theo nền, giá mới đập xuống.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/016.webp?v=tq4lqd"
+    },
+    {
+      "id": "017",
+      "name": "Siêu anh hùng truyện tranh",
+      "blurb": "Quảng cáo dịch vụ kể như một trận đánh, chữ tượng thanh dồn dập.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Quảng cáo dịch vụ kể như một trận đánh, chữ tượng thanh dồn dập.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/017.webp?v=tq4lqd"
+    },
+    {
+      "id": "018",
+      "name": "Cẩm thạch lỏng hồng gân vàng",
+      "blurb": "Nền cẩm thạch lỏng hồng-ngà gân vàng chảy cuộn, giọt nước gợn sóng, chữ serif mảnh.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Nền cẩm thạch lỏng hồng-ngà gân vàng chảy cuộn, giọt nước gợn sóng, chữ serif mảnh.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/018.webp?v=tq4lqd"
+    },
+    {
+      "id": "019",
+      "name": "Neon phòng tập tường gạch",
+      "blurb": "Biển neon trên tường gạch tối, người vẽ bằng nét neon tập lặp, bộ đếm LED nhảy số.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Biển neon trên tường gạch tối, người vẽ bằng nét neon tập lặp, bộ đếm LED nhảy số.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/019.webp?v=tq4lqd"
+    },
+    {
+      "id": "020",
+      "name": "Bàn gỗ nhìn từ trên, vẽ bọt sữa",
+      "blurb": "Góc nhìn thẳng xuống bàn gỗ: bọt sữa tự vẽ thành hình trong tách, món kèm trượt vào.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Góc nhìn thẳng xuống bàn gỗ: bọt sữa tự vẽ thành hình trong tách, món kèm trượt vào.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/020.webp?v=tq4lqd"
+    },
+    {
+      "id": "021",
+      "name": "Gieo hạt thành nhà",
+      "blurb": "Minh hoạ phẳng ấm áp: hạt nảy mầm, cây lớn thành ngôi nhà.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Minh hoạ phẳng ấm áp: hạt nảy mầm, cây lớn thành ngôi nhà.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/021.webp?v=tq4lqd"
+    },
+    {
+      "id": "022",
+      "name": "Băng VHS nửa đêm",
+      "blurb": "Hình nhiễu, lệch kênh, phụ đề trắng. Kinh dị analog.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Hình nhiễu, lệch kênh, phụ đề trắng. Kinh dị analog.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/022.webp?v=tq4lqd"
+    },
+    {
+      "id": "023",
+      "name": "Bình gốm kể chuyện",
+      "blurb": "Bình gốm 3D xoay dưới đèn rọi, hình vẽ trên thân bình chuyển động.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Bình gốm 3D xoay dưới đèn rọi, hình vẽ trên thân bình chuyển động.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/023.webp?v=tq4lqd"
+    },
+    {
+      "id": "024",
+      "name": "Vách hang dưới ánh đuốc",
+      "blurb": "Đuốc rọi vách đá sần, hình vẽ thổ hoàng cổ động đậy trong quầng lửa, máy lướt dọc vách.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Đuốc rọi vách đá sần, hình vẽ thổ hoàng cổ động đậy trong quầng lửa, máy lướt dọc vách.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/024.webp?v=tq4lqd"
+    },
+    {
+      "id": "025",
+      "name": "Tranh khắc gỗ dân gian",
+      "blurb": "Sóng chàm cuộn bọt, truyện dân gian kể bằng mảng màu phẳng.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Sóng chàm cuộn bọt, truyện dân gian kể bằng mảng màu phẳng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/025.webp?v=tq4lqd"
+    },
+    {
+      "id": "026",
+      "name": "Truyện vải nỉ trước giờ ngủ",
+      "blurb": "Thế giới vải nỉ khâu tay, nhịp chậm, ánh đèn ấm.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Thế giới vải nỉ khâu tay, nhịp chậm, ánh đèn ấm.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/026.webp?v=tq4lqd"
+    },
+    {
+      "id": "027",
+      "name": "Bóc tách cơ khí 3D",
+      "blurb": "Vật thể kim loại tách từng lớp dưới đèn studio, có nhãn chú thích.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Vật thể kim loại tách từng lớp dưới đèn studio, có nhãn chú thích.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/027.webp?v=tq4lqd"
+    },
+    {
+      "id": "028",
+      "name": "Bản thảo trung cổ",
+      "blurb": "Trang sách cổ có chữ dát vàng, hình vẽ lề sống dậy.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Trang sách cổ có chữ dát vàng, hình vẽ lề sống dậy.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/028.webp?v=tq4lqd"
+    },
+    {
+      "id": "029",
+      "name": "Phim câm kinh dị",
+      "blurb": "Đen trắng, cầu thang méo, cái bóng tự tách khỏi tường.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Đen trắng, cầu thang méo, cái bóng tự tách khỏi tường.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/029.webp?v=tq4lqd"
+    },
+    {
+      "id": "030",
+      "name": "Cắt cát động 3D",
+      "blurb": "Dao cắt khối cát nhiều lớp màu thành từng lát. Video thoả mãn.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Dao cắt khối cát nhiều lớp màu thành từng lát. Video thoả mãn.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/030.webp?v=tq4lqd"
+    },
+    {
+      "id": "031",
+      "name": "Tranh gạch men lật",
+      "blurb": "Tường gạch men xanh lật từng cột để đổi cảnh.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Tường gạch men xanh lật từng cột để đổi cảnh.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/031.webp?v=tq4lqd"
+    },
+    {
+      "id": "032",
+      "name": "Rối bóng giấy đục lỗ",
+      "blurb": "Sân khấu rối bóng giấy cắt đục lỗ sau màn hổ phách, khán giả bóng đen ngồi phía dưới.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Sân khấu rối bóng giấy cắt đục lỗ sau màn hổ phách, khán giả bóng đen ngồi phía dưới.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/032.webp?v=tq4lqd"
+    },
+    {
+      "id": "033",
+      "name": "Áp phích du lịch cổ điển",
+      "blurb": "Mặt trời toả quạt, núi tuyết, đoàn tàu lao qua mây.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Mặt trời toả quạt, núi tuyết, đoàn tàu lao qua mây.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/033.webp?v=tq4lqd"
+    },
+    {
+      "id": "034",
+      "name": "Đất sét meme 3D",
+      "blurb": "Nhân vật đất sét có mặt, nhịp meme ngắn và lật kết.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Nhân vật đất sét có mặt, nhịp meme ngắn và lật kết.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/034.webp?v=tq4lqd"
+    },
+    {
+      "id": "035",
+      "name": "Quán nhỏ đêm mưa 3D",
+      "blurb": "Mặt tiền quán nhỏ sáng đèn vàng giữa phố mưa đêm, mặt đường ướt soi bóng, máy đẩy chậm vào quầy.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Mặt tiền quán nhỏ sáng đèn vàng giữa phố mưa đêm, mặt đường ướt soi bóng, máy đẩy chậm vào quầy.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/035.webp?v=tq4lqd"
+    },
+    {
+      "id": "036",
+      "name": "Phố đêm đông khách 3D",
+      "blurb": "Phố đêm 3D sách tranh: quán nhỏ sáng đèn, hàng người vòng góc phố, máy bay lên rồi lao zoom.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Phố đêm 3D sách tranh: quán nhỏ sáng đèn, hàng người vòng góc phố, máy bay lên rồi lao zoom.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/036.webp?v=tq4lqd"
+    },
+    {
+      "id": "037",
+      "name": "Mười chất liệu một bố cục",
+      "blurb": "Cùng một cảnh vẽ lại liên tục qua mười chất liệu: sơn dầu, LED, dither, dao động ký, hạt nhựa…",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Cùng một cảnh vẽ lại liên tục qua mười chất liệu: sơn dầu, LED, dither, dao động ký, hạt nhựa…",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/037.webp?v=tq4lqd"
+    },
+    {
+      "id": "038",
+      "name": "Tám chất liệu một cú nhảy",
+      "blurb": "Cùng một chuyển động, vẽ lại qua tám chất liệu bằng shader.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Cùng một chuyển động, vẽ lại qua tám chất liệu bằng shader.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/038.webp?v=tq4lqd"
+    },
+    {
+      "id": "039",
+      "name": "Trailer hành động nhại",
+      "blurb": "Quảng cáo tiệm nhỏ làm như trailer phim: lửa, chậm, chữ to.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Quảng cáo tiệm nhỏ làm như trailer phim: lửa, chậm, chữ to.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/039.webp?v=tq4lqd"
+    },
+    {
+      "id": "040",
+      "name": "Tranh khắc lino ba màu",
+      "blurb": "Tranh khắc lino đen–đỏ–kem, nhân vật đấm theo nhịp nhạc, chữ slab đóng dấu, tia áp phích.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Tranh khắc lino đen–đỏ–kem, nhân vật đấm theo nhịp nhạc, chữ slab đóng dấu, tia áp phích.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/040.webp?v=tq4lqd"
+    },
+    {
+      "id": "041",
+      "name": "Mô hình tí hon tilt-shift",
+      "blurb": "Góc phố đêm 3D như mô hình đồ chơi, tilt-shift nhoè trên dưới, máy lao vào lò nướng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Góc phố đêm 3D như mô hình đồ chơi, tilt-shift nhoè trên dưới, máy lao vào lò nướng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/041.webp?v=tq4lqd"
+    },
+    {
+      "id": "042",
+      "name": "Áp phích Bauhaus phá ngộ nhận",
+      "blurb": "Một con số khổng lồ bị chém nát, câu đúng hiện ra.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "Một con số khổng lồ bị chém nát, câu đúng hiện ra.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/042.webp?v=tq4lqd"
+    },
+    {
+      "id": "043",
+      "name": "HUD camera nhiệt ironbow",
+      "blurb": "Ảnh nhiệt tím-đỏ-vàng với HUD đo đạc, cơ thể nguội dần khi chỉ số tụt.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Ảnh nhiệt tím-đỏ-vàng với HUD đo đạc, cơ thể nguội dần khi chỉ số tụt.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/043.webp?v=tq4lqd"
+    },
+    {
+      "id": "044",
+      "name": "Sách pop-up giấy cắt 3D",
+      "blurb": "Sách pop-up trên bàn gỗ: trang cũ gập xuống, cảnh mới bằng giấy bật dựng lên.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Sách pop-up trên bàn gỗ: trang cũ gập xuống, cảnh mới bằng giấy bật dựng lên.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/044.webp?v=tq4lqd"
+    },
+    {
+      "id": "045",
+      "name": "Trang manga tram chấm đen trắng",
+      "blurb": "Panel manga đen trắng tram chấm, chữ hiệu ứng to đập vào, băng rôn đỏ ở cuối.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Panel manga đen trắng tram chấm, chữ hiệu ứng to đập vào, băng rôn đỏ ở cuối.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/045.webp?v=tq4lqd"
+    },
+    {
+      "id": "046",
+      "name": "Màu nước phác hoạ",
+      "blurb": "Nét mực tự phác, mảng màu nước loang dần vào.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Nét mực tự phác, mảng màu nước loang dần vào.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/046.webp?v=tq4lqd"
+    },
+    {
+      "id": "047",
+      "name": "Origami tự gấp dưới đèn bàn",
+      "blurb": "Các tấm giấy tự gấp thành mô hình origami 3D trên bàn gỗ ấm, hạc giấy bay ngang.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Các tấm giấy tự gấp thành mô hình origami 3D trên bàn gỗ ấm, hạc giấy bay ngang.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/047.webp?v=tq4lqd"
+    },
+    {
+      "id": "048",
+      "name": "Zine photocopy cắt dán",
+      "blurb": "Trang zine đen trắng tram chấm điểm đỏ cam: chữ cắt báo, kéo cắt sticker, băng keo dán.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Trang zine đen trắng tram chấm điểm đỏ cam: chữ cắt báo, kéo cắt sticker, băng keo dán.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/048.webp?v=tq4lqd"
+    },
+    {
+      "id": "049",
+      "name": "Đảo voxel isometric lơ lửng",
+      "blurb": "Hòn đảo khối lập phương nhìn isometric nổ tung thành hàng trăm khối rồi tự lắp lại.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Hòn đảo khối lập phương nhìn isometric nổ tung thành hàng trăm khối rồi tự lắp lại.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/049.webp?v=tq4lqd"
+    },
+    {
+      "id": "050",
+      "name": "Bóng bay xoắn 3D",
+      "blurb": "Nhân vật bóng bay trong phòng pastel, hài và dễ thương.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Nhân vật bóng bay trong phòng pastel, hài và dễ thương.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/050.webp?v=tq4lqd"
+    },
+    {
+      "id": "051",
+      "name": "Áp phích Art Deco vàng kim",
+      "blurb": "Khung Art Deco đen vàng đối xứng, vật nét vàng biến hoá thành tia nắng ánh kim.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Khung Art Deco đen vàng đối xứng, vật nét vàng biến hoá thành tia nắng ánh kim.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/051.webp?v=tq4lqd"
+    },
+    {
+      "id": "052",
+      "name": "Hoạt hình rubber-hose phim cũ",
+      "blurb": "Hoạt hình đen trắng sepia kiểu thập niên 30: nhân vật tay ống, hạt phim, iris đóng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Hoạt hình đen trắng sepia kiểu thập niên 30: nhân vật tay ống, hạt phim, iris đóng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/052.webp?v=tq4lqd"
+    },
+    {
+      "id": "053",
+      "name": "Món ăn anime lấp lánh",
+      "blurb": "Cận cảnh món ăn vẽ kiểu anime bóng bẩy, lấp lánh, hơi nóng bốc rồi lùi ra quán đêm.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Cận cảnh món ăn vẽ kiểu anime bóng bẩy, lấp lánh, hơi nóng bốc rồi lùi ra quán đêm.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/053.webp?v=tq4lqd"
+    },
+    {
+      "id": "054",
+      "name": "Tranh khắc thực vật cổ",
+      "blurb": "Trang tranh thực vật cổ trên giấy ố: nét mực tự vẽ, màu nước loang, tên Latin nghiêng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Trang tranh thực vật cổ trên giấy ố: nét mực tự vẽ, màu nước loang, tên Latin nghiêng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/054.webp?v=tq4lqd"
+    },
+    {
+      "id": "055",
+      "name": "Thế giới kẹo 3D lông xù",
+      "blurb": "Thế giới 3D pastel hồng tím: chủ thể lông bết đi vào cỗ máy, bước ra trắng xù.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Thế giới 3D pastel hồng tím: chủ thể lông bết đi vào cỗ máy, bước ra trắng xù.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/055.webp?v=tq4lqd"
+    },
+    {
+      "id": "056",
+      "name": "Màn hình máy tính 90s pixel",
+      "blurb": "Desktop thập niên 90 pixel art: con trỏ mở file, hộp thoại cài đặt, cửa sổ bật cứng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Desktop thập niên 90 pixel art: con trỏ mở file, hộp thoại cài đặt, cửa sổ bật cứng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/056.webp?v=tq4lqd"
+    },
+    {
+      "id": "057",
+      "name": "Tranh bút sáp thiếu nhi",
+      "blurb": "Tranh bút sáp trẻ con nét run, gạch chéo lộ giấy, cảnh cuộn từ phòng lên vũ trụ.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Tranh bút sáp trẻ con nét run, gạch chéo lộ giấy, cảnh cuộn từ phòng lên vũ trụ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/057.webp?v=tq4lqd"
+    },
+    {
+      "id": "058",
+      "name": "Cắt vật thể thủy tinh 3D",
+      "blurb": "Dao cắt trái cây thủy tinh trong suốt trên bàn gỗ tối, caustics màu gợn trên mặt gỗ.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Dao cắt trái cây thủy tinh trong suốt trên bàn gỗ tối, caustics màu gợn trên mặt gỗ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/058.webp?v=tq4lqd"
+    },
+    {
+      "id": "059",
+      "name": "Phông nền anime gió lộng",
+      "blurb": "Phông nền anime vẽ tay: đồi cỏ lộng gió, mây khổng lồ, camera ngước theo vật bay tới mặt trời.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Phông nền anime vẽ tay: đồi cỏ lộng gió, mây khổng lồ, camera ngước theo vật bay tới mặt trời.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/059.webp?v=tq4lqd"
+    },
+    {
+      "id": "060",
+      "name": "Phòng ngủ 3D đổi ánh sáng",
+      "blurb": "Phòng trẻ con 3D ban đêm: một nguồn sáng nhỏ xua bóng tối, phòng chuyển từ ấm tối sang xanh dịu.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Phòng trẻ con 3D ban đêm: một nguồn sáng nhỏ xua bóng tối, phòng chuyển từ ấm tối sang xanh dịu.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/060.webp?v=tq4lqd"
+    },
+    {
+      "id": "061",
+      "name": "Kính bóng trời xanh Y2K",
+      "blurb": "Trời xanh, đồi cỏ, bong bóng kính và vòng crôm bóng loáng kiểu Y2K trong veo.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Trời xanh, đồi cỏ, bong bóng kính và vòng crôm bóng loáng kiểu Y2K trong veo.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/061.webp?v=tq4lqd"
+    },
+    {
+      "id": "062",
+      "name": "Poster in risograph 3 màu",
+      "blurb": "Poster in risograph cam-xanh-vàng lệch khuôn, chấm halftone, đĩa than quay theo nhịp.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Poster in risograph cam-xanh-vàng lệch khuôn, chấm halftone, đĩa than quay theo nhịp.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/062.webp?v=tq4lqd"
+    },
+    {
+      "id": "063",
+      "name": "Poster phim kinh dị màu 60s",
+      "blurb": "Cảnh phim kinh dị hài màu rực thập niên 60 vẽ phẳng, hạt phim, quả cầu đổi tím sang xanh.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Cảnh phim kinh dị hài màu rực thập niên 60 vẽ phẳng, hạt phim, quả cầu đổi tím sang xanh.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/063.webp?v=tq4lqd"
+    },
+    {
+      "id": "064",
+      "name": "Poster xiếc phẳng sọc toả tia",
+      "blurb": "Sân khấu xiếc vector phẳng, phông sọc đỏ-kem toả tia, con vật nhảy qua vòng lửa.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "Sân khấu xiếc vector phẳng, phông sọc đỏ-kem toả tia, con vật nhảy qua vòng lửa.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/064.webp?v=tq4lqd"
+    },
+    {
+      "id": "065",
+      "name": "Tấm đan len stop-motion",
+      "blurb": "Cả khung là mũi len đan chữ V, đồi len, thảm ô móc, vật len đính nổi rung kiểu stop-motion.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Cả khung là mũi len đan chữ V, đồi len, thảm ô móc, vật len đính nổi rung kiểu stop-motion.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/065.webp?v=tq4lqd"
+    },
+    {
+      "id": "066",
+      "name": "Kính đóng băng tan lộ ánh ấm",
+      "blurb": "Băng lông vũ mọc kín ô kính xanh đêm, rồi một lỗ tan mở ra cảnh quán ấm nhoè đèn vàng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Băng lông vũ mọc kín ô kính xanh đêm, rồi một lỗ tan mở ra cảnh quán ấm nhoè đèn vàng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/066.webp?v=tq4lqd"
+    },
+    {
+      "id": "067",
+      "name": "Thạch 3D trong suốt nảy rung",
+      "blurb": "Khối thạch và gấu dẻo 3D trong suốt nảy rung trên sàn gương tím hồng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Khối thạch và gấu dẻo 3D trong suốt nảy rung trên sàn gương tím hồng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/067.webp?v=tq4lqd"
+    },
+    {
+      "id": "068",
+      "name": "Linh vật đồ chơi nhựa 3D lắp món",
+      "blurb": "Linh vật 3D bóng như đồ chơi nhựa tung món lên trời tím hồng, nguyên liệu bay tới lắp ráp.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Linh vật 3D bóng như đồ chơi nhựa tung món lên trời tím hồng, nguyên liệu bay tới lắp ráp.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/068.webp?v=tq4lqd"
+    },
+    {
+      "id": "069",
+      "name": "Sa mạc xà cừ phụ đề serif",
+      "blurb": "Sa mạc 3D ánh xà cừ pastel, vật phát sáng trôi trên trời, phụ đề serif hiện từng cụm từ.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Sa mạc 3D ánh xà cừ pastel, vật phát sáng trôi trên trời, phụ đề serif hiện từng cụm từ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/069.webp?v=tq4lqd"
+    },
+    {
+      "id": "070",
+      "name": "Mô hình phố tilt-shift low-poly",
+      "blurb": "Khu phố 3D low-poly màu kẹo như mô hình, dải giữa nét, xe chạy vù quanh vòng xuyến.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Khu phố 3D low-poly màu kẹo như mô hình, dải giữa nét, xe chạy vù quanh vòng xuyến.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/070.webp?v=tq4lqd"
+    },
+    {
+      "id": "071",
+      "name": "Sân khấu opera rèm nhung vàng",
+      "blurb": "Khung sân khấu mạ vàng, rèm nhung đỏ vén ra, vật biểu tượng hiện trong vòng đèn rọi.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Khung sân khấu mạ vàng, rèm nhung đỏ vén ra, vật biểu tượng hiện trong vòng đèn rọi.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/071.webp?v=tq4lqd"
+    },
+    {
+      "id": "072",
+      "name": "Đất sét 3D macro mờ tiền cảnh",
+      "blurb": "Nhân vật đất sét 3D có vân tay, stop-motion 12 hình/s, tiền cảnh cỏ nhoè kiểu macro.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Nhân vật đất sét 3D có vân tay, stop-motion 12 hình/s, tiền cảnh cỏ nhoè kiểu macro.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/072.webp?v=tq4lqd"
+    },
+    {
+      "id": "073",
+      "name": "Macro vảy hạt cườm lấy nét",
+      "blurb": "Cận cảnh macro mặt vảy như hạt cườm xanh tím, độ sâu rất mỏng, một hoạ tiết tròn lấy nét.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Cận cảnh macro mặt vảy như hạt cườm xanh tím, độ sâu rất mỏng, một hoạ tiết tròn lấy nét.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/073.webp?v=tq4lqd"
+    },
+    {
+      "id": "074",
+      "name": "Hành lang Art Deco đồng đỏ",
+      "blurb": "Hành lang 3D đối xứng đá đỏ, đồng thau và chrome, camera bay xuyên tới vòm cửa sáng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Hành lang 3D đối xứng đá đỏ, đồng thau và chrome, camera bay xuyên tới vòm cửa sáng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/074.webp?v=tq4lqd"
+    },
+    {
+      "id": "075",
+      "name": "Quảng cáo TV 70s thước vẽ hoa",
+      "blurb": "Bàn caro nắng chiều nhìn từ trên, bánh răng vẽ hoa, lớp phim TV cũ bo góc, hạt ấm.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Bàn caro nắng chiều nhìn từ trên, bánh răng vẽ hoa, lớp phim TV cũ bo góc, hạt ấm.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/075.webp?v=tq4lqd"
+    },
+    {
+      "id": "076",
+      "name": "Phác chì trượt lộ món thật",
+      "blurb": "Nét chì tự vẽ món ăn trên giấy kẻ dòng, tờ giấy trượt đi lộ món thật đúng vị trí.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Nét chì tự vẽ món ăn trên giấy kẻ dòng, tờ giấy trượt đi lộ món thật đúng vị trí.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/076.webp?v=tq4lqd"
+    },
+    {
+      "id": "077",
+      "name": "Nét bút bi sôi nguệch ngoạc",
+      "blurb": "Hoạt hình nét bút bi rung liên tục trên giấy ngà, tô bút dạ lem, một phòng một tình huống.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "Hoạt hình nét bút bi rung liên tục trên giấy ngà, tô bút dạ lem, một phòng một tình huống.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/077.webp?v=tq4lqd"
+    },
+    {
+      "id": "078",
+      "name": "Vải nhuộm chàm đổi màu loang",
+      "blurb": "Tấm vải dệt thô nhấc khỏi chum, màu lục loang dần thành chàm, hoạ tiết trắng hiện rõ.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Tấm vải dệt thô nhấc khỏi chum, màu lục loang dần thành chàm, hoạ tiết trắng hiện rõ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/078.webp?v=tq4lqd"
+    },
+    {
+      "id": "079",
+      "name": "Sân khấu rối 3D sơn mài mặt gương",
+      "blurb": "Thuỷ đình mái đỏ đèn lồng đêm, con rối 3D bóng sơn mài diễn trên mặt hồ phản chiếu.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Thuỷ đình mái đỏ đèn lồng đêm, con rối 3D bóng sơn mài diễn trên mặt hồ phản chiếu.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/079.webp?v=tq4lqd"
+    },
+    {
+      "id": "080",
+      "name": "Tranh cuộn dân gian minhwa cử động",
+      "blurb": "Tranh cuộn lụa xanh giấy ngà, con vật nét cọ khô cử động cắt giấy, con dấu đỏ chốt.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Tranh cuộn lụa xanh giấy ngà, con vật nét cọ khô cử động cắt giấy, con dấu đỏ chốt.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/080.webp?v=tq4lqd"
+    },
+    {
+      "id": "081",
+      "name": "Gốm vỡ tự ghép vàng kintsugi 3D",
+      "blurb": "Mảnh gốm 3D tự bay lại ghép thành bát dưới nắng xiên, vàng lỏng chảy dọc vết nứt.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Mảnh gốm 3D tự bay lại ghép thành bát dưới nắng xiên, vàng lỏng chảy dọc vết nứt.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/081.webp?v=tq4lqd"
+    },
+    {
+      "id": "082",
+      "name": "Tranh dân gian Madhubani tự vẽ",
+      "blurb": "Tranh dân gian viền đôi màu phẳng tự vẽ ra trên giấy thủ công, đối xứng quanh trục giữa.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Tranh dân gian viền đôi màu phẳng tự vẽ ra trên giấy thủ công, đối xứng quanh trục giữa.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/082.webp?v=tq4lqd"
+    },
+    {
+      "id": "083",
+      "name": "Vẽ màu trên nước ebru kéo kim",
+      "blurb": "Nhìn từ trên khay nước rải đốm màu, kim kéo màu loang thành hoa, tờ giấy in lấy tranh.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Nhìn từ trên khay nước rải đốm màu, kim kéo màu loang thành hoa, tờ giấy in lấy tranh.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/083.webp?v=tq4lqd"
+    },
+    {
+      "id": "084",
+      "name": "Bích hoạ Ai Cập dưới ánh đuốc",
+      "blurb": "Bức tường bích hoạ cổ nứt ố dưới đuốc lập loè, nhân vật cắt giấy làm việc theo tầng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Bức tường bích hoạ cổ nứt ố dưới đuốc lập loè, nhân vật cắt giấy làm việc theo tầng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/084.webp?v=tq4lqd"
+    },
+    {
+      "id": "085",
+      "name": "Khung cửi dệt từng mũi vải",
+      "blurb": "Khung cửi dệt từng hàng sợi, dải vải hoạ tiết ghép thành tấm rồi thành khăn trên ma-nơ-canh.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Khung cửi dệt từng hàng sợi, dải vải hoạ tiết ghép thành tấm rồi thành khăn trên ma-nơ-canh.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/085.webp?v=tq4lqd"
+    },
+    {
+      "id": "086",
+      "name": "Tranh vector viền đậm dưới trăng",
+      "blurb": "Vector phẳng viền đen dày, sinh vật gỗ đổi từ xỉn sang rực rỡ bên bậu cửa sổ đêm trăng.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Vector phẳng viền đen dày, sinh vật gỗ đổi từ xỉn sang rực rỡ bên bậu cửa sổ đêm trăng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/086.webp?v=tq4lqd"
+    },
+    {
+      "id": "087",
+      "name": "Biển sơn tay fileteado",
+      "blurb": "Biển hiệu đen bóng sơn tay, dây lá cuộn vàng tự mọc, ruy băng chữ và huy hiệu sản phẩm.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Biển hiệu đen bóng sơn tay, dây lá cuộn vàng tự mọc, ruy băng chữ và huy hiệu sản phẩm.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/087.webp?v=tq4lqd"
+    },
+    {
+      "id": "088",
+      "name": "Poster Vị lai sáp màu chéo",
+      "blurb": "Khối phẳng sáp màu theo trường phái Vị lai, bóng lặp tốc độ, chữ tượng thanh và tia nắng chéo.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Khối phẳng sáp màu theo trường phái Vị lai, bóng lặp tốc độ, chữ tượng thanh và tia nắng chéo.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/088.webp?v=tq4lqd"
+    },
+    {
+      "id": "089",
+      "name": "Tranh ấn tượng nét cọ sống",
+      "blurb": "Cảnh hiên quán ven sông vẽ toàn bằng nét cọ ấn tượng rung liên tục, bóng tím, nước lấp lánh.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Cảnh hiên quán ven sông vẽ toàn bằng nét cọ ấn tượng rung liên tục, bóng tím, nước lấp lánh.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/089.webp?v=tq4lqd"
+    },
+    {
+      "id": "090",
+      "name": "Poster chicha neon cầu vồng",
+      "blurb": "Poster nền đen chữ khối dạ quang dải cầu vồng đập lên tường gạch, nảy theo nhịp và glitch.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Poster nền đen chữ khối dạ quang dải cầu vồng đập lên tường gạch, nảy theo nhịp và glitch.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/090.webp?v=tq4lqd"
+    },
+    {
+      "id": "091",
+      "name": "Tờ flash xăm bật sticker",
+      "blurb": "Tờ giấy hình xăm cổ điển dưới đèn treo, từng hình bứt ra thành sticker viền trắng rồi đáp về.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Tờ giấy hình xăm cổ điển dưới đèn treo, từng hình bứt ra thành sticker viền trắng rồi đáp về.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/091.webp?v=tq4lqd"
+    },
+    {
+      "id": "092",
+      "name": "Ảnh in cyanotype mép cọ",
+      "blurb": "Ảnh in đơn sắc xanh Phổ trên giấy màu nước mép quét cọ, đàn cá voi dưới tia nắng, chữ hiện như rửa ảnh.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Ảnh in đơn sắc xanh Phổ trên giấy màu nước mép quét cọ, đàn cá voi dưới tia nắng, chữ hiện như rửa ảnh.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/092.webp?v=tq4lqd"
+    },
+    {
+      "id": "093",
+      "name": "Gạch nhựa 3D stop-motion",
+      "blurb": "Gạch nhựa bóng 3D tự bay vào khớp kiểu stop-motion macro, chữ ghép bằng nút tròn, bokeh nhiều màu.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Gạch nhựa bóng 3D tự bay vào khớp kiểu stop-motion macro, chữ ghép bằng nút tròn, bokeh nhiều màu.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/093.webp?v=tq4lqd"
+    },
+    {
+      "id": "094",
+      "name": "Gameplay 3D low-poly PS1",
+      "blurb": "Khung game 3D low-poly vỡ điểm có HUD điểm số, nhân vật khối hộp, màn mở khoá vật phẩm trên bục neon.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Khung game 3D low-poly vỡ điểm có HUD điểm số, nhân vật khối hộp, màn mở khoá vật phẩm trên bục neon.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/094.webp?v=tq4lqd"
+    },
+    {
+      "id": "095",
+      "name": "Bìa tạp chí pulp halftone",
+      "blurb": "Bìa tạp chí kinh dị cũ in chấm halftone lệch màu, quái vật hoạt hình, con dấu đỏ đập xuống.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Bìa tạp chí kinh dị cũ in chấm halftone lệch màu, quái vật hoạt hình, con dấu đỏ đập xuống.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/095.webp?v=tq4lqd"
+    },
+    {
+      "id": "096",
+      "name": "Kim loại nóng chảy macro 3D",
+      "blurb": "Cận cảnh 3D ấm: kim loại nóng chảy phát sáng rót vào khuôn, loé trắng, thành phẩm bóng gương xoay trên nền đen.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Cận cảnh 3D ấm: kim loại nóng chảy phát sáng rót vào khuôn, loé trắng, thành phẩm bóng gương xoay trên nền đen.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/096.webp?v=tq4lqd"
+    },
+    {
+      "id": "097",
+      "name": "Anime cel đối kháng hoàng hôn",
+      "blurb": "Hoạt hình 2D cel kiểu anime đối kháng: đòn đánh lao vào camera, tia tốc độ, sóng xung kích, hoàng hôn.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Hoạt hình 2D cel kiểu anime đối kháng: đòn đánh lao vào camera, tia tốc độ, sóng xung kích, hoàng hôn.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/097.webp?v=tq4lqd"
+    },
+    {
+      "id": "098",
+      "name": "Bàn bài nhung đỏ in cổ",
+      "blurb": "Ba lá bài in thạch bản cũ trên nền nhung đỏ cạnh ngọn nến, lá giữa lật phóng to, thẻ giấy kem kết.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Ba lá bài in thạch bản cũ trên nền nhung đỏ cạnh ngọn nến, lá giữa lật phóng to, thẻ giấy kem kết.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/098.webp?v=tq4lqd"
+    },
+    {
+      "id": "099",
+      "name": "Bo mạch macro 3D phát sáng",
+      "blurb": "Cận cảnh 3D bo mạch, tia điện nổ và dòng sáng cam lan theo đường mạch, máy đậy nắp và bật màn hình.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Cận cảnh 3D bo mạch, tia điện nổ và dòng sáng cam lan theo đường mạch, máy đậy nắp và bật màn hình.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/099.webp?v=tq4lqd"
+    },
+    {
+      "id": "100",
+      "name": "Đám mây điểm quét LiDAR",
+      "blurb": "Đám mây điểm nhìn từ trên: vạch quét lướt qua, lớp phủ tan thành tia, lộ công trình bằng chấm xanh vàng.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Đám mây điểm nhìn từ trên: vạch quét lướt qua, lớp phủ tan thành tia, lộ công trình bằng chấm xanh vàng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/100.webp?v=tq4lqd"
+    },
+    {
+      "id": "101",
+      "name": "Áp phích Art Nouveau in đá",
+      "blurb": "Áp phích Art Nouveau in thạch bản: nhân vật trong khung vòm có hào quang hoa văn, hoa lá bung ra rồi thu lại.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Áp phích Art Nouveau in thạch bản: nhân vật trong khung vòm có hào quang hoa văn, hoa lá bung ra rồi thu lại.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/101.webp?v=tq4lqd"
+    },
+    {
+      "id": "102",
+      "name": "Áp phích psychedelic tan chảy",
+      "blurb": "Áp phích ảo giác thập niên 60 màu chói: chữ méo sóng, cả khung tan chảy xoáy vào tâm thành nền paisley.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Áp phích ảo giác thập niên 60 màu chói: chữ méo sóng, cả khung tan chảy xoáy vào tâm thành nền paisley.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/102.webp?v=tq4lqd"
+    },
+    {
+      "id": "103",
+      "name": "Vệt sáng phơi sáng dài",
+      "blurb": "Phòng tối, bóng người mờ, đèn LED ở tay chân vẽ vệt neon phơi sáng rồi tự viết thành chữ sáng.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Phòng tối, bóng người mờ, đèn LED ở tay chân vẽ vệt neon phơi sáng rồi tự viết thành chữ sáng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/103.webp?v=tq4lqd"
+    },
+    {
+      "id": "104",
+      "name": "Sơ đồ tuyến tàu vẽ ký tự",
+      "blurb": "Sơ đồ tuyến tàu điện phẳng: biểu tượng xe vẽ các tuyến màu qua ga, ghép thành một ký tự khổng lồ.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Sơ đồ tuyến tàu điện phẳng: biểu tượng xe vẽ các tuyến màu qua ga, ghép thành một ký tự khổng lồ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/104.webp?v=tq4lqd"
+    },
+    {
+      "id": "105",
+      "name": "Biển LED 3D ảo giác góc phố",
+      "blurb": "Biển LED 3D anamorphic ôm góc toà nhà đêm mưa: sản phẩm và mascot như lao ra khỏi màn hình.",
+      "group": "ads",
+      "groupLabel": "Quảng cáo ngành",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "Biển LED 3D anamorphic ôm góc toà nhà đêm mưa: sản phẩm và mascot như lao ra khỏi màn hình.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/105.webp?v=tq4lqd"
+    },
+    {
+      "id": "106",
+      "name": "Dây cước trường véc-tơ",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/106.webp?v=tq4lqd"
+    },
+    {
+      "id": "107",
+      "name": "Hàng Trống khí tượng",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/107.webp?v=tq4lqd"
+    },
+    {
+      "id": "108",
+      "name": "Tem thư khui hộp",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/108.webp?v=tq4lqd"
+    },
+    {
+      "id": "109",
+      "name": "Biểu đồ manga",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/109.webp?v=tq4lqd"
+    },
+    {
+      "id": "110",
+      "name": "Rối nước đất sét",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/110.webp?v=tq4lqd"
+    },
+    {
+      "id": "111",
+      "name": "Kính vạn hoa like",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/111.webp?v=tq4lqd"
+    },
+    {
+      "id": "112",
+      "name": "Sơn mài glitch",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/112.webp?v=tq4lqd"
+    },
+    {
+      "id": "113",
+      "name": "Con dấu tiếp vận",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/113.webp?v=tq4lqd"
+    },
+    {
+      "id": "114",
+      "name": "Tre zoetrope quét mã",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/114.webp?v=tq4lqd"
+    },
+    {
+      "id": "115",
+      "name": "Màn kim sonar",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/115.webp?v=tq4lqd"
+    },
+    {
+      "id": "116",
+      "name": "Giấy dó điện tim",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/116.webp?v=tq4lqd"
+    },
+    {
+      "id": "117",
+      "name": "Diều tre khí động truyện dọc",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/117.webp?v=tq4lqd"
+    },
+    {
+      "id": "118",
+      "name": "Bể cá bảng tính",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/118.webp?v=tq4lqd"
+    },
+    {
+      "id": "119",
+      "name": "Tin nhắn bảng đất sét",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/119.webp?v=tq4lqd"
+    },
+    {
+      "id": "120",
+      "name": "Vở ô li sống dậy",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/120.webp?v=tq4lqd"
+    },
+    {
+      "id": "121",
+      "name": "Pháp lam dự báo",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/121.webp?v=tq4lqd"
+    },
+    {
+      "id": "122",
+      "name": "Vá áo jean",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/122.webp?v=tq4lqd"
+    },
+    {
+      "id": "123",
+      "name": "Khuôn bánh in chữ",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/123.webp?v=tq4lqd"
+    },
+    {
+      "id": "124",
+      "name": "Mực tàu tỉ số",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/124.webp?v=tq4lqd"
+    },
+    {
+      "id": "125",
+      "name": "Gốm lam Bát Tràng lỏng",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/125.webp?v=tq4lqd"
+    },
+    {
+      "id": "126",
+      "name": "Trống đồng mưa đạn",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/126.webp?v=tq4lqd"
+    },
+    {
+      "id": "127",
+      "name": "Đông Hồ có thanh máu",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/127.webp?v=tq4lqd"
+    },
+    {
+      "id": "128",
+      "name": "Bảng điện chứng khoán thơ",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/128.webp?v=tq4lqd"
+    },
+    {
+      "id": "129",
+      "name": "Đèn kéo quân",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/129.webp?v=tq4lqd"
+    },
+    {
+      "id": "130",
+      "name": "Phông chiếu sau truy đuổi",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/130.webp?v=tq4lqd"
+    },
+    {
+      "id": "131",
+      "name": "Khảm vàng emoji",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/131.webp?v=tq4lqd"
+    },
+    {
+      "id": "132",
+      "name": "Phấn vỉa hè 3D",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/132.webp?v=tq4lqd"
+    },
+    {
+      "id": "133",
+      "name": "Nét nhòe dây chuyền",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/133.webp?v=tq4lqd"
+    },
+    {
+      "id": "134",
+      "name": "Tò he 3D",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/134.webp?v=tq4lqd"
+    },
+    {
+      "id": "135",
+      "name": "Mực từ mê cung",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 5,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/135.webp?v=tq4lqd"
+    },
+    {
+      "id": "136",
+      "name": "Sticker bom tin nóng",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/136.webp?v=tq4lqd"
+    },
+    {
+      "id": "137",
+      "name": "Búp bê giấy thay đồ",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/137.webp?v=tq4lqd"
+    },
+    {
+      "id": "138",
+      "name": "Khung thoại phổ âm",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/138.webp?v=tq4lqd"
+    },
+    {
+      "id": "139",
+      "name": "Bọc khí phân tử",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/139.webp?v=tq4lqd"
+    },
+    {
+      "id": "140",
+      "name": "Kẻ biển Sài Gòn",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/140.webp?v=tq4lqd"
+    },
+    {
+      "id": "141",
+      "name": "Tranh kính cắt lớp",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/141.webp?v=tq4lqd"
+    },
+    {
+      "id": "142",
+      "name": "Thêu chữ thập pixel",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/142.webp?v=tq4lqe"
+    },
+    {
+      "id": "143",
+      "name": "Bốn khung địa chấn",
+      "blurb": "",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/143.webp?v=tq4lqe"
+    },
+    {
+      "id": "144",
+      "name": "Lồng đèn số liệu",
+      "blurb": "",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/144.webp?v=tq4lqe"
+    },
+    {
+      "id": "145",
+      "name": "Thị trấn khối kỳ lạ",
+      "blurb": "Thị trấn khối kiểu map game sandbox nắng đẹp, luật phi lý \"Ở thị trấn này…\", từ khoá hoá khối vàng 3D rơi xuống phố.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Thị trấn khối kiểu map game sandbox nắng đẹp, luật phi lý \"Ở thị trấn này…\", từ khoá hoá khối vàng 3D rơi xuống phố.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/145.webp?v=tq4lqe"
+    },
+    {
+      "id": "146",
+      "name": "Obby nhảy ải",
+      "blurb": "Nhân vật khối chạy nhảy qua bục kẹo trên dung nham, mỗi bục là một mục; rơi, hồi sinh rồi cả đường lật 90°.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Nhân vật khối chạy nhảy qua bục kẹo trên dung nham, mỗi bục là một mục; rơi, hồi sinh rồi cả đường lật 90°.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/146.webp?v=tq4lqe"
+    },
+    {
+      "id": "147",
+      "name": "Đám đông qua cổng nhân",
+      "blurb": "Đám người tí hon chạy qua cổng +10, ×2, −5 như quảng cáo game; cổng ×3 cuối làm đám đông phình gấp ba.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Đám người tí hon chạy qua cổng +10, ×2, −5 như quảng cáo game; cổng ×3 cuối làm đám đông phình gấp ba.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/147.webp?v=tq4lqe"
+    },
+    {
+      "id": "148",
+      "name": "Rút chốt vàng",
+      "blurb": "Giải đố rút chốt như quảng cáo game: rút sai thì dung nham đổ và tua lại, rút đúng thì vàng chảy đầy hũ.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Giải đố rút chốt như quảng cáo game: rút sai thì dung nham đổ và tua lại, rút đúng thì vàng chảy đầy hũ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/148.webp?v=tq4lqe"
+    },
+    {
+      "id": "149",
+      "name": "Máy gắp thú",
+      "blurb": "Tủ máy gắp đèn LED hồng xanh: lần một càng gắp trượt, lần hai trúng viên nang và bung chữ kết quả.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Tủ máy gắp đèn LED hồng xanh: lần một càng gắp trượt, lần hai trúng viên nang và bung chữ kết quả.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/149.webp?v=tq4lqe"
+    },
+    {
+      "id": "150",
+      "name": "Mở gói thẻ ánh kim",
+      "blurb": "Xé gói giấy bạc, ba thẻ trượt ra, thẻ cuối SIÊU HIẾM bật sáng holo cầu vồng và xoay 3D khoe chỉ số.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d",
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Xé gói giấy bạc, ba thẻ trượt ra, thẻ cuối SIÊU HIẾM bật sáng holo cầu vồng và xoay 3D khoe chỉ số.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/150.webp?v=tq4lqe"
+    },
+    {
+      "id": "151",
+      "name": "Slime đua kính hiển vi",
+      "blurb": "Giọt slime hồng kim tuyến đua trong trường kính hiển vi, qua cổng boost kéo giãn, rồi giãn thành con số chốt.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Giọt slime hồng kim tuyến đua trong trường kính hiển vi, qua cổng boost kéo giãn, rồi giãn thành con số chốt.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/151.webp?v=tq4lqe"
+    },
+    {
+      "id": "152",
+      "name": "Hạt nước hợp cấp",
+      "blurb": "Hạt hydrogel rơi vào khay, hai hạt cùng cấp nhập thành hạt to hơn; hạt lớn nhất hút sạch badge đỏ.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Hạt hydrogel rơi vào khay, hai hạt cùng cấp nhập thành hạt to hơn; hạt lớn nhất hút sạch badge đỏ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/152.webp?v=tq4lqe"
+    },
+    {
+      "id": "153",
+      "name": "Bách khoa vô lý",
+      "blurb": "Sinh vật ghép đồ vật lao vào thẻ tiêu bản, tiến hoá thành trùm rồi bị con dấu PHÂN LOẠI ép thành sticker.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Sinh vật ghép đồ vật lao vào thẻ tiêu bản, tiến hoá thành trùm rồi bị con dấu PHÂN LOẠI ép thành sticker.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/153.webp?v=tq4lqe"
+    },
+    {
+      "id": "154",
+      "name": "Chữ phồng vượt chướng ngại",
+      "blurb": "Một từ bằng chữ bơm hơi cam chạy trên đường đua tím, bị búa xốp đập bẹp, chui cổng hẹp rồi bung thành tiêu đề.",
+      "group": "faceless",
+      "groupLabel": "Kể chuyện faceless",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Một từ bằng chữ bơm hơi cam chạy trên đường đua tím, bị búa xốp đập bẹp, chui cổng hẹp rồi bung thành tiêu đề.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/154.webp?v=tq4lqe"
+    },
+    {
+      "id": "155",
+      "name": "Ngũ quả xếp khối",
+      "blurb": "Mãng cầu, dừa, đu đủ, xoài 3D rơi xếp khít lên mâm bồng đồng như game xếp khối; đủ hàng \"cầu vừa đủ xài\" thì loé vàng.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Mãng cầu, dừa, đu đủ, xoài 3D rơi xếp khít lên mâm bồng đồng như game xếp khối; đủ hàng \"cầu vừa đủ xài\" thì loé vàng.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/155.webp?v=tq4lqe"
+    },
+    {
+      "id": "156",
+      "name": "Lân nhịp combo",
+      "blurb": "Đầu lân giấy bồi nhún theo game nhịp mặt trống; combo ×10 thì lân phóng lên cột ngậm bao lì xì, pháo giấy đỏ bung.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Đầu lân giấy bồi nhún theo game nhịp mặt trống; combo ×10 thì lân phóng lên cột ngậm bao lì xì, pháo giấy đỏ bung.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/156.webp?v=tq4lqe"
+    },
+    {
+      "id": "157",
+      "name": "Xe máy chở núi đồ",
+      "blurb": "Xe số chạy giữa phố nắng, đồ đạc rơi chồng lên baga thành tháp đung đưa, thước đo vượt ngân sách, máy lùi lộ cả núi.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Xe số chạy giữa phố nắng, đồ đạc rơi chồng lên baga thành tháp đung đưa, thước đo vượt ngân sách, máy lùi lộ cả núi.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/157.webp?v=tq4lqe"
+    },
+    {
+      "id": "158",
+      "name": "Karaoke VCD hoàng hôn",
+      "blurb": "Nền biển hoàng hôn mờ nhoè như đĩa karaoke đầu 2000, bốn chấm đếm nhịp, chữ viền dày tô màu theo lời NAM / NỮ.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 2,
+      "score": 0,
+      "script": "Nền biển hoàng hôn mờ nhoè như đĩa karaoke đầu 2000, bốn chấm đếm nhịp, chữ viền dày tô màu theo lời NAM / NỮ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/158.webp?v=tq4lqe"
+    },
+    {
+      "id": "159",
+      "name": "Bài chòi gameshow",
+      "blurb": "Ba chòi tre mái tranh miền Trung thành gameshow: thẻ bài bật khỏi ống, lật 3D, cờ \"TRÚNG\" giơ cao.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Ba chòi tre mái tranh miền Trung thành gameshow: thẻ bài bật khỏi ống, lật 3D, cờ \"TRÚNG\" giơ cao.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/159.webp?v=tq4lqe"
+    },
+    {
+      "id": "160",
+      "name": "Xe bánh mì pit-stop",
+      "blurb": "Xe bánh mì vỉa hè thành đội pit-stop: găng tay màu lắp từng lớp có nhãn giá, đồng hồ đỏ chớp, ổ bánh về đích.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Xe bánh mì vỉa hè thành đội pit-stop: găng tay màu lắp từng lớp có nhãn giá, đồng hồ đỏ chớp, ổ bánh về đích.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/160.webp?v=tq4lqe"
+    },
+    {
+      "id": "161",
+      "name": "Lá dong đua gói",
+      "blurb": "Gói bánh chưng thành màn đua tốc độ: lá dong gấp từng nếp, lạt buộc, rồi dùng lạt cắt bánh chia 4 phần.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Gói bánh chưng thành màn đua tốc độ: lá dong gấp từng nếp, lạt buộc, rồi dùng lạt cắt bánh chia 4 phần.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/161.webp?v=tq4lqe"
+    },
+    {
+      "id": "162",
+      "name": "Mái ngói domino sóng",
+      "blurb": "Mái ngói âm dương phố cổ lật như domino, sóng sáng lan chéo; hai chuỗi gặp nhau, cả mái lộ chữ khổng lồ.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "3d"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Mái ngói âm dương phố cổ lật như domino, sóng sáng lan chéo; hai chuỗi gặp nhau, cả mái lộ chữ khổng lồ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/162.webp?v=tq4lqe"
+    },
+    {
+      "id": "163",
+      "name": "Thư pháp chém chữ",
+      "blurb": "Giấy đỏ Tết, khối chữ và quả bay lên bị nét cọ chém mực tung; ba nhát chém ghép thành chữ thư pháp Quốc ngữ.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "2d"
+      ],
+      "difficulty": 3,
+      "score": 0,
+      "script": "Giấy đỏ Tết, khối chữ và quả bay lên bị nét cọ chém mực tung; ba nhát chém ghép thành chữ thư pháp Quốc ngữ.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/163.webp?v=tq4lqe"
+    },
+    {
+      "id": "164",
+      "name": "Áo dài nhiễu xạ",
+      "blurb": "Hai tà áo dài tím Huế uốn chữ S ánh cầu vồng như cách tử, thẻ swatch lao vào, tà quét tách ánh sáng thành tiêu đề.",
+      "group": "viet-nam",
+      "groupLabel": "Việt Nam hoá",
+      "tech": [
+        "shader"
+      ],
+      "difficulty": 4,
+      "score": 0,
+      "script": "Hai tà áo dài tím Huế uốn chữ S ánh cầu vồng như cách tử, thẻ swatch lao vào, tà quét tách ánh sáng thành tiêu đề.",
+      "hasVideo": false,
+      "video": null,
+      "poster": "media/164.webp?v=tq4lqe"
+    }
+  ]
 }
